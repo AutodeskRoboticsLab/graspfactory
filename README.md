@@ -77,8 +77,8 @@ You can use this sample data to:
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/your-username/graspfactory-visualization.git
-cd GraspFactory
+git clone https://github.com/AutodeskRoboticsLab/graspfactory.git
+cd graspfactory
 ```
 
 2. Create a conda environment
