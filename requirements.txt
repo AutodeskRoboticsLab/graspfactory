@@ -1,0 +1,2 @@
+trimesh==4.6.6
+pyglet==1.5.31
