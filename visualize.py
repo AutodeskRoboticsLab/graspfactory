@@ -53,7 +53,7 @@ def main():
             successful_grasps_widths = grasps_widths[success_indices]
             
             # Load mesh
-            mesh_path = f"{grasps_path[:-len('grasps')]}/meshes/{data['mesh_uid']}.obj"
+            mesh_path = f"{grasps_path[:-len('grasps/')]}/meshes/{data['mesh_uid']}.obj"
             mesh = trimesh.load(mesh_path)
             
             # Sample random grasps
